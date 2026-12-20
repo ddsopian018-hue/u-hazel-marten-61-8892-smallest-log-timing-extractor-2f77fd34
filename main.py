@@ -1,0 +1,1 @@
+from re import*;from glob import*;f=glob('/input/*')[0];open('/output'+f[6:-2]+'out','w').write(str(sum(map(int,findall(r'took=(\d{1,30})ms',open(f).read())))))
